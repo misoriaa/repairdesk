@@ -1,0 +1,1 @@
+<?php require __DIR__.'/../src/bootstrap.php';$u=guard();start('Профиль',$u);?><h1>Профиль</h1><section class="panel"><dl><dt>ФИО</dt><dd><?=h($u['full_name'])?></dd><dt>Логин</dt><dd><?=h($u['login'])?></dd><dt>Роль</dt><dd><?=h(ROLES[$u['role']])?></dd></dl></section><?php finish();

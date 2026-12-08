@@ -1,0 +1,1 @@
+<?php require __DIR__.'/../src/bootstrap.php';csrf();$_SESSION=[];$c=session_get_cookie_params();setcookie(session_name(),'', ['expires'=>time()-3600,'path'=>$c['path'],'domain'=>$c['domain'],'secure'=>$c['secure'],'httponly'=>$c['httponly'],'samesite'=>$c['samesite']]);session_destroy();redirect('login.php');
