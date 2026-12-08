@@ -1,0 +1,40 @@
+No syntax errors detected in ./config.example.php
+No syntax errors detected in ./src/bootstrap.php
+No syntax errors detected in ./src/view.php
+No syntax errors detected in ./src/admin.php
+No syntax errors detected in ./src/data.php
+No syntax errors detected in ./db/set_passwords.php
+No syntax errors detected in ./index.php
+No syntax errors detected in ./public/users.php
+No syntax errors detected in ./public/devices.php
+No syntax errors detected in ./public/profile.php
+No syntax errors detected in ./public/rooms.php
+No syntax errors detected in ./public/request_form.php
+No syntax errors detected in ./public/login.php
+No syntax errors detected in ./public/requests.php
+No syntax errors detected in ./public/logout.php
+No syntax errors detected in ./public/request.php
+No syntax errors detected in ./public/cancel.php
+No syntax errors detected in ./public/index.php
+
+HTTP and Chromium checks (no MySQL):
+GET index.php: 200 OK
+GET login.php: 200 OK
+GET requests.php: 303 OK
+GET request.php?id=60: 303 OK
+GET users.php: 303 OK
+GET rooms.php: 303 OK
+GET devices.php: 303 OK
+GET request_form.php: 303 OK
+GET profile.php: 303 OK
+GET logout.php: 405 OK
+POST login without CSRF: 403 OK
+Database unavailable during login: 503, no technical details OK
+login HTTP page 360px: no overflow, sidebar/header 0px OK
+login HTTP page 768px: no overflow, sidebar/header 0px OK
+login HTTP page 1280px: no overflow, sidebar/header 0px OK
+detail layout fixture (not database) 360px: no overflow, sidebar/header 141px OK
+detail layout fixture (not database) 768px: no overflow, sidebar/header 103px OK
+detail layout fixture (not database) 1280px: no overflow, sidebar/header 900px OK
+
+Final logout cookie update: php -l passed.
